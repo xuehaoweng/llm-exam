@@ -1,0 +1,125 @@
+# ==============================================
+# AI在线出题系统 - Git属性配置
+# ==============================================
+
+# 自动检测文本文件并执行LF规范化
+* text=auto
+
+# ==============================================
+# 源代码文件 - 强制LF换行符
+# ==============================================
+
+# Python 文件
+*.py text eol=lf
+*.pyx text eol=lf
+*.pyi text eol=lf
+
+# JavaScript/TypeScript 文件
+*.js text eol=lf
+*.jsx text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.vue text eol=lf
+*.json text eol=lf
+
+# Web 文件
+*.html text eol=lf
+*.htm text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.sass text eol=lf
+*.less text eol=lf
+
+# 配置文件
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.ini text eol=lf
+*.cfg text eol=lf
+*.conf text eol=lf
+
+# Markdown 和文档
+*.md text eol=lf
+*.txt text eol=lf
+*.rst text eol=lf
+
+# Shell 脚本
+*.sh text eol=lf
+*.bash text eol=lf
+
+# Dockerfile
+Dockerfile text eol=lf
+*.dockerfile text eol=lf
+
+# ==============================================
+# Windows 专用文件 - 强制CRLF
+# ==============================================
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# ==============================================
+# 二进制文件 - 不进行文本处理
+# ==============================================
+
+# 图片
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg binary
+*.webp binary
+
+# 字体
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.eot binary
+
+# 压缩文件
+*.zip binary
+*.tar binary
+*.gz binary
+*.7z binary
+*.rar binary
+
+# 其他二进制文件
+*.pdf binary
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+
+# ==============================================
+# Git LFS 支持（大文件）
+# ==============================================
+
+# 如果需要处理大文件，取消下面的注释
+# *.zip filter=lfs diff=lfs merge=lfs -text
+# *.pdf filter=lfs diff=lfs merge=lfs -text
+# *.png filter=lfs diff=lfs merge=lfs -text
+# *.jpg filter=lfs diff=lfs merge=lfs -text
+
+# ==============================================
+# 语言特定设置
+# ==============================================
+
+# Python
+*.py linguist-language=Python
+
+# TypeScript
+*.ts linguist-language=TypeScript
+*.tsx linguist-language=TypeScript
+
+# Vue
+*.vue linguist-language=Vue
+
+# ==============================================
+# 导出忽略（用于打包时排除某些文件）
+# ==============================================
+.gitattributes export-ignore
+.gitignore export-ignore
+README.md export-ignore
+TROUBLESHOOT.md export-ignore
+CLEANUP_SUMMARY.md export-ignore
